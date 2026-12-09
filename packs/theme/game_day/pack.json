@@ -1,0 +1,21 @@
+{
+  "format": "courtscore-pack-v1",
+  "type": "theme",
+  "id": "game_day",
+  "version": 1,
+  "minAppVersionCode": 15,
+  "title": "🏐 Game Day",
+  "description": "Arena court backdrop with confetti — downloaded theme",
+  "files": [],
+  "theme": {
+    "colors": {
+      "rootBg": "#FF0A1628", "teamABg": "#E61565C0", "teamBBg": "#E6C62828",
+      "teamAStroke": "#FFFFFFFF", "teamBStroke": "#FFFFFFFF", "strokeWidthDp": 2, "cornerRadiusDp": 22,
+      "scoreAColor": "#FFFFFFFF", "scoreBColor": "#FFFFFFFF", "nameColor": "#FFFFFFFF", "glowRadius": 10
+    },
+    "background": { "gradient": ["#FF0A1628", "#FF1B3A5C"], "angle": 90, "image": "bg.webp", "dim": 0.35 },
+    "effect": { "kind": "confetti", "density": 0.35, "speed": 0.5 },
+    "fontFamily": "sans-serif-condensed",
+    "watchAccent": "#FF1565C0"
+  }
+}
