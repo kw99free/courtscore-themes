@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CourtScore Privacy Policy</title><style>body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;
+padding:24px 18px 60px;color:#1b1c21;background:#fff}h1{font-size:1.8em;margin:.2em 0 .6em}h2{margin-top:1.8em;
+border-bottom:1px solid #e3e3e8;padding-bottom:.2em}h3{margin-top:1.4em}code{background:#f1f1f4;padding:1px 4px;
+border-radius:4px}a{color:#1565c0}nav{font-size:.9em;margin-bottom:1.5em}nav a{margin-right:1em}
+@media(prefers-color-scheme:dark){body{background:#121214;color:#e8e8ec}h2{border-color:#33333a}
+code{background:#26262c}a{color:#90caf9}}</style></head>
+<body>
+<nav><a href="index.html">CourtScore</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<h1>CourtScore Privacy Policy</h1>
+<p><strong>Effective date:</strong> 2026-12-11<br>
+<strong>Developer:</strong> Kam Wong Dev (Google Play developer name)<br>
+<strong>Contact:</strong> kw99.freelancer@gmail.com</p>
+<p>CourtScore is a court-side volleyball scoreboard, video recorder and livestreaming app. This policy explains what data the Google Play version of CourtScore handles, where it goes, and the choices you have.</p>
+<p><strong>Summary:</strong> CourtScore has no user accounts, no advertising, no analytics and no tracking, and the developer runs no servers that receive your data. Your matches, recordings and settings stay on your device. Data leaves your device only when <em>you</em> use a feature that sends it somewhere: uploading or livestreaming to YouTube, the optional AI video analysis, syncing with your own devices on your local network, or a bug report you choose to send.</p>
+<h2>1. Data stored only on your device</h2>
+<ul>
+<li><strong>Match data:</strong> scores, sets, team names, player names and rosters, tournament brackets and match history.</li>
+<li><strong>Recordings:</strong> videos you record (with audio from the microphone), clips you trim, and the per-match analysis files saved next to them.</li>
+<li><strong>Settings:</strong> themes, voices, preferences and any AI service API keys you enter.</li>
+<li><strong>Diagnostics:</strong> crash details and usage counters, kept locally for troubleshooting.</li>
+</ul>
+<p>These stay in the app's private storage or in the video folder you choose. They are removed when you delete them in the app (Maintenance screen) or uninstall the app. Android backup is turned off for CourtScore, so the app's private data isn't copied to cloud backups.</p>
+<h2>2. Data that leaves your device, and only when you use the feature</h2>
+<h3>YouTube (optional)</h3>
+<p>If you sign in with Google to upload or livestream to YouTube, CourtScore asks for permission to manage your YouTube account (<code>youtube</code>) and to upload videos (<code>youtube.upload</code>). It uses this access only to:</p>
+<ul>
+<li>upload the recordings you choose (or that you queued for auto-upload) to your channel, as <strong>private</strong> videos unless you change that, with the title and description you set;</li>
+<li>create and run livestreams you start, including sending the live video and audio feed;</li>
+<li>read the channel and broadcast details needed to do the above.</li>
+</ul>
+<p>The sign-in tokens are stored only in the app's private storage on your device. Your videos are sent directly from your device to Google/YouTube over an encrypted connection; the developer never receives them. To revoke access at any time, go to your Google Account settings: <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</p>
+<p>CourtScore's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. CourtScore doesn't use YouTube data for advertising, doesn't sell it, and doesn't transfer it to anyone except as needed to provide the features above.</p>
+<p>YouTube's own terms and Google's privacy policy apply to content on YouTube: <a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a> and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+<h3>AI video analysis (optional, off by default)</h3>
+<p>The AI player-clip feature can send still frames from your recordings, together with the match's <strong>team rosters (player names)</strong> and your request, to an AI service <strong>you</strong> configure:</p>
+<ul>
+<li><strong>Google Gemini</strong> or <strong>OpenAI</strong>, using your own API key, over an encrypted connection; or</li>
+<li>an <strong>Ollama</strong> server you run yourself, which may be on your local network.</li>
+</ul>
+<p>Frames show the people in your recordings, and the rosters name them. Only use this feature if you have the right to share those images and names, including permission from players (or their parents or guardians) where required. The AI provider's own terms and privacy policy apply to what you send. The developer doesn't receive these frames.</p>
+<h3>Local network sync and remote control</h3>
+<p>When you use multi-device sync or remote control, CourtScore exchanges scores and control commands with other devices on the same Wi-Fi network or hotspot (UDP port 45880 and a small built-in web server). This traffic stays on your local network and isn't encrypted, so use it only on networks you trust.</p>
+<h3>Voice commands</h3>
+<p>Voice control uses your device's speech recognition service. Depending on your device and settings, that service (for example Google's) may process the audio on its own servers under its own privacy policy. CourtScore receives only the recognized text and doesn't store or send voice audio.</p>
+<h3>Bug reports</h3>
+<p>If you tap <em>Bug Report / Feedback</em>, CourtScore prepares diagnostic text (app version, device model, recent errors and usage counters) and opens your device's share sheet. Nothing is sent unless you choose an app and recipient and send it yourself.</p>
+<h3>Downloads</h3>
+<p>CourtScore may download theme/skin content from Google Drive links. Like any download, this reveals your IP address to the host; nothing else is sent.</p>
+<h3>Spotify</h3>
+<p>If enabled, CourtScore sends play/pause commands to the Spotify app on your device so callouts aren't drowned out. No data is sent to Spotify's servers by CourtScore.</p>
+<h3>In-app purchases</h3>
+<p>CourtScore Pro and the optional coffee tips are bought through Google Play Billing. Google handles the payment; CourtScore never sees your card or payment details. The app only asks Google Play whether this Google account owns CourtScore Pro, so it can unlock Pro on your devices. No purchase data is sent to the developer.</p>
+<h2>3. Permissions</h2>
+<p>CourtScore asks for these permissions only when you use the related feature:</p>
+<ul>
+<li><strong>Camera and microphone:</strong> recording, livestreaming, video preview.</li>
+<li><strong>Nearby Wi-Fi devices</strong> (Location on Android 12 and older, where Android requires it for Wi-Fi): starting an offline hotspot or finding devices for score sync.</li>
+<li><strong>Location</strong> (CourtScore Pro, optional): the "Location on video" setting stamps the place name or coordinates onto your recordings. The location is read only while recording with that setting on, is stored only in the video, and leaves your device only if you upload or stream that video. You can turn it off in ☰ → Video. Without it, CourtScore doesn't determine or record your location.</li>
+<li><strong>Bluetooth:</strong> Bluetooth clickers and remotes.</li>
+<li><strong>Notifications and foreground service:</strong> showing upload progress while recordings upload to YouTube in the background.</li>
+</ul>
+<h2>4. Children</h2>
+<p>CourtScore is intended for use by adults, such as coaches, scorekeepers and parents. It isn't directed at children, and it doesn't knowingly collect personal information from children. Recordings may show minors playing sport: the person recording is responsible for getting any consent their league, school or local law requires before recording, uploading, livestreaming or analysing them.</p>
+<h2>5. Sharing and selling</h2>
+<p>The developer doesn't sell personal data, doesn't share it for advertising, and doesn't receive it except for bug reports you choose to send. Data goes to Google/YouTube or an AI provider only at your direction, as described above.</p>
+<h2>6. Retention and deletion</h2>
+<ul>
+<li><strong>On your device:</strong> delete recordings and match data in the app, or uninstall CourtScore to remove everything in its private storage.</li>
+<li><strong>On YouTube:</strong> manage or delete uploaded videos in YouTube Studio; revoke CourtScore's access in your Google Account.</li>
+<li><strong>AI providers:</strong> governed by your agreement with that provider.</li>
+<li><strong>Bug reports you sent:</strong> email the contact address above to ask for deletion.</li>
+</ul>
+<h2>7. Security</h2>
+<p>Network requests to Google, YouTube and the AI providers use HTTPS. Sign-in tokens and API keys are kept in the app's private storage. Local-network sync isn't encrypted (see above). No method of storage or transmission is completely secure.</p>
+<h2>8. Changes</h2>
+<p>If this policy changes, the new version is posted at this address with a new effective date.</p>
+<h2>9. Contact</h2>
+<p>Questions or requests: kw99.freelancer@gmail.com</p>
+</body></html>
